@@ -61,6 +61,12 @@ EXAMPLES = [
 def main():
     client = Client()
 
+    existing = list(client.list_datasets(dataset_name=DATASET_NAME))
+    if existing:
+        dataset = existing[0]
+        print(f"Dataset already exists: {DATASET_NAME} (id={dataset.id})")
+        return
+
     dataset = client.create_dataset(
         dataset_name=DATASET_NAME,
         description=DATASET_DESCRIPTION,
