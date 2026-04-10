@@ -167,7 +167,7 @@ In GitHub go to UI, create PR and merge. The action will kick off.
 
 ### 4. Manual trigger (optional)
 
-Go to `Actions > LangSmith Eval Pipeline > Run workflow` to trigger manually. You can override the accuracy threshold in the input field.
+Go to `Actions > LangSmith Eval Pipeline > Run workflow` to trigger manually. You can override the accuracy threshold in the input field. Set the value to `15` to trigger a failure and have the failed test cases sent to the annotation queue.
 
 ### 5. Require the eval to pass before merging (optional)
 
