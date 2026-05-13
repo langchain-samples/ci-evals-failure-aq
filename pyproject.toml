@@ -5,6 +5,6 @@ description = "Example: LangSmith offline evals integrated with GitHub CI/CD"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "langsmith>=0.3.0",
+    "langsmith>=0.8.0",
     "langchain-openai",
 ]
